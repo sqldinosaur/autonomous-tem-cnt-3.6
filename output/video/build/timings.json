@@ -1,57 +1,63 @@
 {
-  "voice": "af_heart",
-  "speed": 1.1,
-  "total_seconds": 128.71,
+  "voice": "bm_lewis",
+  "lang": "en-gb",
+  "speed": 1.15,
+  "total_seconds": 124.87,
   "segments": [
     {
       "slide": "01_title",
-      "seconds": 9.617,
-      "words": 29
+      "seconds": 9.425,
+      "words": 28
     },
     {
       "slide": "02_artefacts",
-      "seconds": 8.705,
+      "seconds": 9.111,
       "words": 24
     },
     {
       "slide": "03_defocus",
-      "seconds": 14.721,
-      "words": 36
+      "seconds": 12.695,
+      "words": 29
     },
     {
       "slide": "04_damage",
-      "seconds": 12.311,
-      "words": 35
-    },
-    {
-      "slide": "05_film",
-      "seconds": 11.585,
+      "seconds": 10.241,
       "words": 27
     },
     {
+      "slide": "05_film",
+      "seconds": 10.391,
+      "words": 24
+    },
+    {
       "slide": "06_tilt",
-      "seconds": 9.281,
+      "seconds": 9.516,
       "words": 27
     },
     {
       "slide": "07_detectors",
-      "seconds": 18.092,
-      "words": 45
+      "seconds": 14.017,
+      "words": 33
     },
     {
       "slide": "08_ml",
-      "seconds": 18.476,
-      "words": 48
+      "seconds": 13.868,
+      "words": 38
     },
     {
       "slide": "09_results",
-      "seconds": 14.871,
-      "words": 37
+      "seconds": 12.844,
+      "words": 32
     },
     {
-      "slide": "10_finale",
-      "seconds": 11.049,
-      "words": 26
+      "slide": "10_gains",
+      "seconds": 12.289,
+      "words": 31
+    },
+    {
+      "slide": "11_finale",
+      "seconds": 10.473,
+      "words": 25
     }
   ]
 }

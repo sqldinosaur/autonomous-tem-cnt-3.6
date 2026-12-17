@@ -15,8 +15,9 @@ BUILD.mkdir(exist_ok=True)
 MODELS = Path.home() / '.cache' / 'kokoro'
 OUT_MP4 = HERE / 'CNT_3_6_Results_Summary.mp4'
 
-VOICE = 'af_heart'
-SPEED = 1.10
+VOICE = 'bm_lewis'
+LANG = 'en-gb'
+SPEED = 1.15
 SR = 24000
 LEAD_IN = 0.40
 GAP = 0.30
@@ -26,38 +27,39 @@ TAIL = 1.00
 SCRIPT = [
     ('01_title',
      "Carbon nanotubes are only a few nanometres wide. And in the electron microscope, "
-     "what you see is not quite what is there. Here is how we measured them anyway."),
+     "what you see is not quite what is there. Here is how we measured them."),
     ('02_artefacts',
      "Four artefacts stand in the way. Defocus fringes, beam damage, the support film, and tilt. "
      "We measured how far each one pushes the answer."),
     ('03_defocus',
-     "Start with defocus. Same tube, true diameter five point six nine nanometres. "
-     "Underfocus, the detector reads three point one to three point eight. "
-     "Overfocus, and it reads seventeen. A three fold error, from the optics alone."),
+     "Start with defocus. True diameter, five point six nine nanometres. Underfocus, the detector "
+     "reads about three and a half. Overfocus, seventeen. A three fold error, from the optics alone."),
     ('04_damage',
      "Then beam damage. At three hundred kilovolts, forty eight seconds of dose moved the diameter "
-     "by two percent and lifted the noise. At eighty kilovolts, below the knock on threshold, "
-     "the same tube held steady."),
+     "and lifted the noise. At eighty kilovolts, the same tube held steady."),
     ('05_film',
-     "The amorphous carbon film adds twenty six to thirty nine percent background noise. "
-     "A zero point nine nanometre single walled tube vanishes into it completely. Zero detections."),
+     "The amorphous carbon film adds up to thirty nine percent background noise. A zero point nine "
+     "nanometre tube vanishes into it completely. Zero detections."),
     ('06_tilt',
-     "And tilt. At zero degrees, three clean widths. At three degrees, the tube splinters into six false ones. "
-     "By six degrees, it has left the focal plane."),
+     "And tilt. At zero degrees, three clean widths. At three degrees, the tube splinters into six "
+     "false ones. By six degrees, it has left the focal plane."),
     ('07_detectors',
-     "So we compared detectors, on identical frames. The baseline fringe detector scored one point five "
-     "zero zero nanometres. C T F inversion alone barely moved it. But C T F widths, with inverse "
-     "visibility weighting, reached one point four four four, from the same photons."),
+     "So we compared detectors, on identical frames. The baseline scored one point five zero zero "
+     "nanometres. C T F inversion alone barely moved it. With inverse visibility weighting, "
+     "one point four four four."),
     ('08_ml',
-     "The learning sits in two places. A kernel regression turns each reactor log, catalyst, temperature, "
-     "feed and time, into a full diameter distribution, trained on thirty three specimens. "
-     "Then every detection updates it as a weighted empirical C D F, and the agent picks its own next shot."),
+     "The learning sits in two places. A kernel regression turns each reactor log into a full "
+     "diameter distribution. Then every detection updates it as a weighted empirical C D F, and the "
+     "agent picks its own next shot."),
     ('09_results',
-     "Across twenty five specimens, active imaging reached a Wasserstein error of one point four nine nine "
-     "nanometres, against one point six nine seven for fixed imaging. Eleven point seven percent better, "
-     "in forty three percent less time."),
-    ('10_finale',
-     "Best, or tied best, on twenty three of twenty five specimens. Twenty one seconds of instrument time "
+     "Across twenty five specimens, active imaging reached one point four nine nine nanometres, "
+     "against one point six nine seven for fixed. Eleven point seven percent better, in forty three "
+     "percent less time."),
+    ('10_gains',
+     "And the gains concentrate. On specimen S fifteen, the error fell from five point seven four to "
+     "three point seven five nanometres. Ten specimens improved, thirteen tied, only two got worse."),
+    ('11_finale',
+     "Best, or tied best, on twenty three of twenty five. Twenty one seconds of instrument time "
      "instead of thirty seven. Smarter targeting beat more frames."),
 ]
 
@@ -67,7 +69,7 @@ def main():
     track = [np.zeros(int(LEAD_IN * SR), dtype=np.float32)]
     timings = []
     for slide, text in SCRIPT:
-        samples, sr = kokoro.create(text, voice=VOICE, speed=SPEED, lang='en-us')
+        samples, sr = kokoro.create(text, voice=VOICE, speed=SPEED, lang=LANG)
         samples = np.asarray(samples, dtype=np.float32)
         if sr != SR:
             raise SystemExit(f'unexpected sample rate {sr}')
@@ -89,7 +91,7 @@ def main():
     total = sum(t['seconds'] for t in timings)
     print(f'total {total:.1f} s ({int(total // 60)}:{total % 60:04.1f})')
     (BUILD / 'timings.json').write_text(json.dumps(
-        {'voice': VOICE, 'speed': SPEED, 'total_seconds': round(total, 2),
+        {'voice': VOICE, 'lang': LANG, 'speed': SPEED, 'total_seconds': round(total, 2),
          'segments': timings}, indent=2) + '\n')
 
     concat = []

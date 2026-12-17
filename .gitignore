@@ -28,3 +28,4 @@ output/video/build/slides.txt
 output/artifact_report/*.npz
 output/artifact_report/*.npy
 output/artifact_report/*.log
+output/video/samples/[A-F]_*.mp3
