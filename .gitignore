@@ -19,3 +19,12 @@ solution/.runtime/
 # Local generated checks (canonical generated outputs live in output/)
 results/check/
 results/reproduction/
+
+# Video build intermediates (narration wav / ffmpeg concat list)
+output/video/build/narration.wav
+output/video/build/slides.txt
+
+# Raw simulator frame dumps from the artefact study (regenerate with the run_*.py scripts)
+output/artifact_report/*.npz
+output/artifact_report/*.npy
+output/artifact_report/*.log

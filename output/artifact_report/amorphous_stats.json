@@ -1,0 +1,104 @@
+[
+  {
+    "label": "demo/single.png",
+    "background_median": 143.0,
+    "background_std": 38.1,
+    "background_rel_noise_pct": 26.65,
+    "dark_percentile": 0.0,
+    "wall_contrast": 143.0,
+    "cnr_darkest_0.5pct": 3.75,
+    "measure_detections": [
+      {
+        "diameter_nm": 2.39,
+        "confidence": 1.0
+      },
+      {
+        "diameter_nm": 2.41,
+        "confidence": 1.0
+      },
+      {
+        "diameter_nm": 2.28,
+        "confidence": 1.0
+      },
+      {
+        "diameter_nm": 1.39,
+        "confidence": 0.5
+      }
+    ]
+  },
+  {
+    "label": "demo/few.png",
+    "background_median": 126.0,
+    "background_std": 48.74,
+    "background_rel_noise_pct": 38.68,
+    "dark_percentile": 0.0,
+    "wall_contrast": 126.0,
+    "cnr_darkest_0.5pct": 2.59,
+    "measure_detections": [
+      {
+        "diameter_nm": 6.91,
+        "confidence": 0.49
+      }
+    ]
+  },
+  {
+    "label": "demo/multi.png",
+    "background_median": 141.0,
+    "background_std": 36.47,
+    "background_rel_noise_pct": 25.86,
+    "dark_percentile": 0.0,
+    "wall_contrast": 141.0,
+    "cnr_darkest_0.5pct": 3.87,
+    "measure_detections": [
+      {
+        "diameter_nm": 16.23,
+        "confidence": 1.0
+      },
+      {
+        "diameter_nm": 13.06,
+        "confidence": 0.63
+      },
+      {
+        "diameter_nm": 15.75,
+        "confidence": 0.59
+      },
+      {
+        "diameter_nm": 6.66,
+        "confidence": 0.49
+      },
+      {
+        "diameter_nm": 9.22,
+        "confidence": 0.53
+      },
+      {
+        "diameter_nm": 11.53,
+        "confidence": 0.56
+      }
+    ]
+  },
+  {
+    "label": "temtwin eval-S1 SWCNT ~0.9 nm (80 kV, 4 s)",
+    "background_median": 95.9,
+    "background_std": 7.98,
+    "background_rel_noise_pct": 8.32,
+    "dark_percentile": 75.0,
+    "wall_contrast": 20.9,
+    "cnr_darkest_0.5pct": 2.61,
+    "measure_detections": []
+  },
+  {
+    "label": "temtwin eval-S1 MWCNT 5.7 nm (200 kV, 4 s)",
+    "background_median": 266.0,
+    "background_std": 13.28,
+    "background_rel_noise_pct": 4.99,
+    "dark_percentile": 231.7,
+    "wall_contrast": 34.3,
+    "cnr_darkest_0.5pct": 2.58,
+    "measure_detections": [
+      {
+        "diameter_nm": 3.04,
+        "confidence": 0.49
+      }
+    ]
+  }
+]

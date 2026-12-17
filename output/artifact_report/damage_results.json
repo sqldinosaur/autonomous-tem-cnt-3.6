@@ -1,0 +1,426 @@
+{
+  "sample": "eval-S3",
+  "true_outer_nm": 9.209,
+  "walls": 3,
+  "n": 384,
+  "series_300kV": [
+    {
+      "frame": 1,
+      "cumulative_exposure_s": 2.0,
+      "instrument_s": 2.0,
+      "dose_e_m2": 6.005718878358843e+22,
+      "mean": 3752.28,
+      "std": 56.518,
+      "wall_s": 3.56,
+      "measured": [
+        {
+          "diameter_nm": 7.923,
+          "confidence": 1.0,
+          "length_nm": 48.75
+        },
+        {
+          "diameter_nm": 24.777,
+          "confidence": 0.693,
+          "length_nm": 10.25
+        },
+        {
+          "diameter_nm": 11.375,
+          "confidence": 0.529,
+          "length_nm": 9.75
+        },
+        {
+          "diameter_nm": 15.68,
+          "confidence": 0.512,
+          "length_nm": 9.0
+        },
+        {
+          "diameter_nm": 3.301,
+          "confidence": 0.558,
+          "length_nm": 9.5
+        },
+        {
+          "diameter_nm": 16.142,
+          "confidence": 0.541,
+          "length_nm": 8.5
+        }
+      ]
+    },
+    {
+      "frame": 2,
+      "cumulative_exposure_s": 4.0,
+      "instrument_s": 4.0,
+      "dose_e_m2": 1.2009493795008354e+23,
+      "mean": 3752.06,
+      "std": 56.712,
+      "wall_s": 10.39,
+      "measured": [
+        {
+          "diameter_nm": 7.98,
+          "confidence": 1.0,
+          "length_nm": 52.75
+        },
+        {
+          "diameter_nm": 7.959,
+          "confidence": 1.0,
+          "length_nm": 8.0
+        },
+        {
+          "diameter_nm": 4.785,
+          "confidence": 0.691,
+          "length_nm": 8.5
+        }
+      ]
+    },
+    {
+      "frame": 4,
+      "cumulative_exposure_s": 8.0,
+      "instrument_s": 8.0,
+      "dose_e_m2": 2.4021574710880873e+23,
+      "mean": 3752.65,
+      "std": 57.249,
+      "wall_s": 3.12,
+      "measured": [
+        {
+          "diameter_nm": 8.013,
+          "confidence": 1.0,
+          "length_nm": 45.0
+        },
+        {
+          "diameter_nm": 7.91,
+          "confidence": 1.0,
+          "length_nm": 14.0
+        },
+        {
+          "diameter_nm": 5.869,
+          "confidence": 0.487,
+          "length_nm": 9.75
+        }
+      ]
+    },
+    {
+      "frame": 8,
+      "cumulative_exposure_s": 16.0,
+      "instrument_s": 16.0,
+      "dose_e_m2": 4.804090420391869e+23,
+      "mean": 3752.36,
+      "std": 58.017,
+      "wall_s": 0.16,
+      "measured": [
+        {
+          "diameter_nm": 8.07,
+          "confidence": 1.0,
+          "length_nm": 48.25
+        },
+        {
+          "diameter_nm": 13.353,
+          "confidence": 0.602,
+          "length_nm": 10.0
+        },
+        {
+          "diameter_nm": 11.165,
+          "confidence": 0.492,
+          "length_nm": 9.0
+        }
+      ]
+    },
+    {
+      "frame": 12,
+      "cumulative_exposure_s": 24.0,
+      "instrument_s": 24.0,
+      "dose_e_m2": 7.205721178997267e+23,
+      "mean": 3752.54,
+      "std": 59.254,
+      "wall_s": 0.04,
+      "measured": [
+        {
+          "diameter_nm": 8.056,
+          "confidence": 1.0,
+          "length_nm": 46.75
+        },
+        {
+          "diameter_nm": 8.019,
+          "confidence": 1.0,
+          "length_nm": 10.5
+        },
+        {
+          "diameter_nm": 12.199,
+          "confidence": 0.535,
+          "length_nm": 9.25
+        },
+        {
+          "diameter_nm": 12.993,
+          "confidence": 0.514,
+          "length_nm": 10.75
+        }
+      ]
+    },
+    {
+      "frame": 16,
+      "cumulative_exposure_s": 32.0,
+      "instrument_s": 32.0,
+      "dose_e_m2": 9.607880601910666e+23,
+      "mean": 3752.62,
+      "std": 59.905,
+      "wall_s": 0.94,
+      "measured": [
+        {
+          "diameter_nm": 8.076,
+          "confidence": 1.0,
+          "length_nm": 50.0
+        },
+        {
+          "diameter_nm": 8.076,
+          "confidence": 1.0,
+          "length_nm": 12.25
+        }
+      ]
+    },
+    {
+      "frame": 24,
+      "cumulative_exposure_s": 48.0,
+      "instrument_s": 48.0,
+      "dose_e_m2": 1.441200295990941e+24,
+      "mean": 3752.04,
+      "std": 62.15,
+      "wall_s": 1.02,
+      "measured": [
+        {
+          "diameter_nm": 8.083,
+          "confidence": 1.0,
+          "length_nm": 48.0
+        },
+        {
+          "diameter_nm": 8.052,
+          "confidence": 1.0,
+          "length_nm": 12.0
+        }
+      ]
+    }
+  ],
+  "series_80kV": [
+    {
+      "frame": 1,
+      "cumulative_exposure_s": 4.0,
+      "instrument_s": 4.0,
+      "dose_e_m2": 1.4436032859317487e+24,
+      "mean": 149.87,
+      "std": 10.433,
+      "wall_s": 35.68,
+      "measured": [
+        {
+          "diameter_nm": 8.113,
+          "confidence": 1.0,
+          "length_nm": 42.5
+        },
+        {
+          "diameter_nm": 8.153,
+          "confidence": 0.666,
+          "length_nm": 9.25
+        },
+        {
+          "diameter_nm": 14.457,
+          "confidence": 0.483,
+          "length_nm": 8.75
+        }
+      ]
+    },
+    {
+      "frame": 2,
+      "cumulative_exposure_s": 8.0,
+      "instrument_s": 8.0,
+      "dose_e_m2": 1.4460059277644962e+24,
+      "mean": 149.83,
+      "std": 10.495,
+      "wall_s": 0.03,
+      "measured": [
+        {
+          "diameter_nm": 8.121,
+          "confidence": 1.0,
+          "length_nm": 51.5
+        },
+        {
+          "diameter_nm": 3.521,
+          "confidence": 0.54,
+          "length_nm": 12.75
+        },
+        {
+          "diameter_nm": 17.502,
+          "confidence": 0.48,
+          "length_nm": 10.75
+        }
+      ]
+    },
+    {
+      "frame": 4,
+      "cumulative_exposure_s": 16.0,
+      "instrument_s": 16.0,
+      "dose_e_m2": 1.4508113854714132e+24,
+      "mean": 149.96,
+      "std": 10.543,
+      "wall_s": 0.03,
+      "measured": [
+        {
+          "diameter_nm": 7.967,
+          "confidence": 1.0,
+          "length_nm": 51.0
+        },
+        {
+          "diameter_nm": 4.262,
+          "confidence": 0.514,
+          "length_nm": 9.25
+        }
+      ]
+    },
+    {
+      "frame": 8,
+      "cumulative_exposure_s": 32.0,
+      "instrument_s": 32.0,
+      "dose_e_m2": 1.4604248251889003e+24,
+      "mean": 149.91,
+      "std": 10.573,
+      "wall_s": 0.03,
+      "measured": [
+        {
+          "diameter_nm": 8.111,
+          "confidence": 1.0,
+          "length_nm": 45.75
+        },
+        {
+          "diameter_nm": 8.291,
+          "confidence": 1.0,
+          "length_nm": 9.0
+        }
+      ]
+    },
+    {
+      "frame": 12,
+      "cumulative_exposure_s": 48.0,
+      "instrument_s": 48.0,
+      "dose_e_m2": 1.4700370460867684e+24,
+      "mean": 149.91,
+      "std": 10.732,
+      "wall_s": 0.04,
+      "measured": [
+        {
+          "diameter_nm": 8.047,
+          "confidence": 1.0,
+          "length_nm": 52.0
+        }
+      ]
+    },
+    {
+      "frame": 16,
+      "cumulative_exposure_s": 64.0,
+      "instrument_s": 64.0,
+      "dose_e_m2": 1.4796479616140629e+24,
+      "mean": 149.92,
+      "std": 10.714,
+      "wall_s": 0.03,
+      "measured": [
+        {
+          "diameter_nm": 8.023,
+          "confidence": 1.0,
+          "length_nm": 35.25
+        }
+      ]
+    },
+    {
+      "frame": 24,
+      "cumulative_exposure_s": 96.0,
+      "instrument_s": 96.0,
+      "dose_e_m2": 1.4988688353494135e+24,
+      "mean": 149.8,
+      "std": 10.877,
+      "wall_s": 0.03,
+      "measured": [
+        {
+          "diameter_nm": 8.082,
+          "confidence": 1.0,
+          "length_nm": 46.25
+        }
+      ]
+    }
+  ],
+  "series_contam": [
+    {
+      "frame": 0,
+      "cumulative_exposure_s": 4.0,
+      "instrument_s": 4.0,
+      "dose_e_m2": 1.5012712161672958e+24,
+      "mean": 149.89,
+      "std": 10.851,
+      "wall_s": 0.04,
+      "measured": [
+        {
+          "diameter_nm": 8.133,
+          "confidence": 1.0,
+          "length_nm": 53.25
+        }
+      ]
+    },
+    {
+      "frame": 1,
+      "cumulative_exposure_s": 12.0,
+      "instrument_s": 12.0,
+      "dose_e_m2": 1.506075629846249e+24,
+      "mean": 299.74,
+      "std": 15.947,
+      "wall_s": 0.03,
+      "measured": [
+        {
+          "diameter_nm": 8.058,
+          "confidence": 1.0,
+          "length_nm": 38.0
+        }
+      ]
+    },
+    {
+      "frame": 2,
+      "cumulative_exposure_s": 28.0,
+      "instrument_s": 28.0,
+      "dose_e_m2": 1.51568410928514e+24,
+      "mean": 599.5,
+      "std": 25.306,
+      "wall_s": 0.04,
+      "measured": [
+        {
+          "diameter_nm": 8.081,
+          "confidence": 1.0,
+          "length_nm": 56.25
+        }
+      ]
+    },
+    {
+      "frame": 3,
+      "cumulative_exposure_s": 60.0,
+      "instrument_s": 60.0,
+      "dose_e_m2": 1.5349003723752806e+24,
+      "mean": 1199.05,
+      "std": 38.573,
+      "wall_s": 0.04,
+      "measured": [
+        {
+          "diameter_nm": 8.072,
+          "confidence": 1.0,
+          "length_nm": 46.75
+        }
+      ]
+    },
+    {
+      "frame": 4,
+      "cumulative_exposure_s": 124.0,
+      "instrument_s": 188.0,
+      "dose_e_m2": 1.6117821267638155e+24,
+      "mean": 2248.13,
+      "std": 55.342,
+      "wall_s": 21.23,
+      "measured": [
+        {
+          "diameter_nm": 8.018,
+          "confidence": 1.0,
+          "length_nm": 49.75
+        }
+      ]
+    }
+  ]
+}
